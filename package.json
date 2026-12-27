@@ -1,26 +1,34 @@
 {
-  "name": "approvaldesk-scaffold",
+  "name": "approvaldesk",
   "version": "0.1.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "predev": "node scripts/write-amplify-status.mjs",
+    "prebuild": "node scripts/write-amplify-status.mjs",
+    "typecheck": "node scripts/write-amplify-status.mjs && tsc --noEmit"
   },
   "dependencies": {
+    "@aws-amplify/adapter-nextjs": "^1.8.2",
+    "aws-amplify": "^6.22.3",
     "next": "16.5.3",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
   "devDependencies": {
+    "@aws-amplify/backend": "^1.25.1",
+    "@aws-amplify/backend-cli": "^1.10.1",
     "@tailwindcss/turbopack": "4.3.3",
+    "@types/aws-lambda": "^8.10.166",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^10",
     "eslint-config-next": "16.5.3",
     "tailwindcss": "4.3.3",
-    "typescript": "^5"
+    "typescript": "^5.9.3"
   }
 }

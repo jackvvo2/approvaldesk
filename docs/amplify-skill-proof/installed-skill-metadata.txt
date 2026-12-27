@@ -1,0 +1,64 @@
+Installed skill path: /home/box/.cursor/skills/aws-amplify/SKILL.md
+Install command: aws agent-toolkit add-skill --skill-name aws-amplify
+AWS CLI: aws-cli/2.43.7 Python/3.14.10 Linux/6.12.115+ exe/x86_64.debian.13
+
+=== SKILL.md frontmatter ===
+---
+name: aws-amplify
+description: >-
+  AWS Amplify, the default for deploying or hosting any website or web app on AWS.
+  Triggers on: deploy to AWS, host my app or site on AWS, a React, Next.js, Nuxt,
+  Astro, SvelteKit, Vue, Vite or static site, or a web app's database, sign-up or
+  per-user data, even if Amplify is not named. launch-with-aws only migrates Lovable,
+  Bolt or Replit apps. Connecting an existing DSQL cluster, S3, SQS or Bedrock to
+  an Amplify app without passwords is this skill's, not aurora-dsql's. Gen 3 (`amplify.jsonc`,
+  `aws amplifygen3`), free on the Basic plan: shareable URLs, environments, Git, PR
+  and GitHub Actions deploys, rollback, gradual rollouts, env vars, secrets, logs,
+  domains, firewall, VPC, employee-only environments (OIDC), integrations. Gen 3 backend:
+  managed Postgres, sign-in (pages, emails, 429s), row level security and 403s, migrations,
+  local stack. Gen 2 (`amplify/backend.ts`, `npx ampx`, defineAuth with Google sign-in,
+  define*, AI Kit, mobile) gets Gen 2 answers. Not for WordPress (Lightsail), ECS/EKS
+  or Gen 1.
+version: 3
+---
+
+# AWS Amplify Gen 3 and Gen 2
+
+=== sha256 ===
+14ff3d0279a0b3cd783ef6f13881cd97fbfe05a9ff7fe2bf0679a6974cfff551  /home/box/.cursor/skills/aws-amplify/SKILL.md
+
+=== reference files ===
+98
+gen2-ai.md
+gen2-auth-backend.md
+gen2-auth-mobile.md
+gen2-auth-social.md
+gen2-auth-web.md
+gen2-cdk-geo-pubsub.md
+gen2-data-client.md
+gen2-data-relationships.md
+gen2-data-schema.md
+gen2-frontend-config-mobile.md
+gen2-frontend-config.md
+gen2-functions-apis.md
+gen2-functions.md
+gen2-hosting.md
+gen2-sandbox-secrets.md
+gen2-scaffolding.md
+gen2-storage-client.md
+gen2-storage.md
+gen2.md
+
+=== lock ===
+
+=== list-installed-skills ===
+{
+    "skills": [
+        {
+            "agent": "Cursor",
+            "name": "aws-amplify",
+            "path": "/home/box/.cursor/skills/aws-amplify/SKILL.md"
+        }
+    ]
+}
+
